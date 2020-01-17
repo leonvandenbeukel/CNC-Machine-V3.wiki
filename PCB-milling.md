@@ -29,3 +29,5 @@ The result looks like this:
 
 ![alt text](https://github.com/leonvandenbeukel/CNC-Machine-V3/blob/master/Image/pcb.jpg)
 
+As you can see the drill holes have a little offset. This is due to the tool change. It's better to store the zero xy position from the trace operation. Then do a full homing cycle and after that return to the stored position.
+
