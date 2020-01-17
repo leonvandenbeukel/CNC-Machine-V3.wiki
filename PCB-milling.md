@@ -24,3 +24,8 @@ Drilling:
 For the cutout I've used the Cutout tool.
 
 I've used the Makita router with a 30 degree 0.1 v-bit (3.175 mm with a little collet) with a speed of approx. 15.000 rpm.
+
+The result looks like this:
+
+![alt text](https://github.com/leonvandenbeukel/CNC-Machine-V3/blob/master/Image/pcb.jpg)
+
